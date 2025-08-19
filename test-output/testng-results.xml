@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-19T17:14:00 IST" name="Suite" finished-at="2025-08-19T17:14:16 IST" duration-ms="15525">
+    <groups>
+    </groups>
+    <test started-at="2025-08-19T17:14:00 IST" name="Testonfirefox" finished-at="2025-08-19T17:14:16 IST" duration-ms="15525">
+      <class name="testcases.TC_002_login">
+        <test-method is-config="true" signature="launch_browser()[pri:0, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:00 IST" name="launch_browser" finished-at="2025-08-19T17:14:08 IST" duration-ms="8051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch_browser -->
+        <test-method signature="verify_url()[pri:1, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:08 IST" name="verify_url" finished-at="2025-08-19T17:14:08 IST" duration-ms="60" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_url -->
+        <test-method signature="navigate_to_signup()[pri:2, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:08 IST" name="navigate_to_signup" finished-at="2025-08-19T17:14:12 IST" duration-ms="3396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigate_to_signup -->
+        <test-method signature="login_vaid_cred(java.lang.String,java.lang.String)[pri:3, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:12 IST" name="login_vaid_cred" data-provider="user_cred" finished-at="2025-08-19T17:14:13 IST" duration-ms="1140" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[zafarsharif824@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Zafar@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_vaid_cred -->
+        <test-method signature="Check_login_cred(java.lang.String,java.lang.String)[pri:4, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:13 IST" name="Check_login_cred" data-provider="user_cred" finished-at="2025-08-19T17:14:13 IST" duration-ms="114" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[zafarsharif824@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Zafar@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Check_login_cred -->
+        <test-method signature="click_login_button()[pri:5, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:13 IST" name="click_login_button" finished-at="2025-08-19T17:14:13 IST" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_login_button -->
+        <test-method signature="verfiy_post_login()[pri:6, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:13 IST" name="verfiy_post_login" finished-at="2025-08-19T17:14:15 IST" duration-ms="1954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verfiy_post_login -->
+        <test-method is-config="true" signature="close_browser()[pri:0, instance:testcases.TC_002_login@6d60fe40]" started-at="2025-08-19T17:14:15 IST" name="close_browser" finished-at="2025-08-19T17:14:16 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close_browser -->
+      </class> <!-- testcases.TC_002_login -->
+    </test> <!-- Testonfirefox -->
+  </suite> <!-- Suite -->
+</testng-results>

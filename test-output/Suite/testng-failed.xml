@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="TestonChrome(failed)">
+    <classes>
+      <class name="testcases.TC_004_search_oneway_flight">
+        <methods>
+          <include name="verify_one_way_checkbox_is_selected"/>
+          <include name="Select_origin"/>
+          <include name="verify_url"/>
+          <include name="close_browser"/>
+          <include name="launch_browser"/>
+          <include name="input_To_flight"/>
+          <include name="input_origin_flight"/>
+        </methods>
+      </class> <!-- testcases.TC_004_search_oneway_flight -->
+    </classes>
+  </test> <!-- TestonChrome(failed) -->
+</suite> <!-- Failed suite [Suite] -->
